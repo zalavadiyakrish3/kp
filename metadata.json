@@ -1,0 +1,6 @@
+{
+  "name": "Gujarati Social Creator",
+  "description": "Convert topics or news articles into Instagram-ready posts and reels in Gujarati.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
